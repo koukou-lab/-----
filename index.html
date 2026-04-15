@@ -112,10 +112,10 @@
     position: absolute;
     inset: 0;
     background:
-      linear-gradient(135deg, rgba(80,65,45,0.35), rgba(20,30,50,0.3)),
-      url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%25" stop-color="%23567a9e"/><stop offset="60%25" stop-color="%23c4a882"/><stop offset="100%25" stop-color="%23e8cda8"/></linearGradient></defs><rect fill="url(%23sky)" width="1440" height="900"/><rect fill="%23333028" y="550" width="1440" height="350" opacity="0.6"/><rect fill="%23444038" x="100" y="380" width="300" height="170" rx="2"/><rect fill="%2352493c" x="120" y="360" width="260" height="20" rx="1"/><rect fill="%23555548" x="500" y="320" width="400" height="230" rx="2"/><rect fill="%2363594a" x="520" y="300" width="360" height="20" rx="1"/><rect fill="%23ddd8cc" x="540" y="370" width="80" height="120" opacity="0.4"/><rect fill="%23ddd8cc" x="660" y="370" width="80" height="80" opacity="0.3"/><rect fill="%23ddd8cc" x="780" y="360" width="60" height="100" opacity="0.25"/><rect fill="%23404538" x="1000" y="400" width="340" height="150" rx="2"/><rect fill="%234d5242" x="1020" y="380" width="300" height="20" rx="1"/><circle fill="%23e8c490" cx="1300" cy="180" r="60" opacity="0.7"/></svg>');
+      linear-gradient(135deg, rgba(28, 22, 18, 0.52), rgba(20, 30, 50, 0.2)),
+      url("images/タクト設計.PNG");
     background-size: cover;
-    background-position: center;
+    background-position: center 35%;
     filter: brightness(0.85);
   }
 
@@ -404,6 +404,11 @@
     transition: transform 0.6s;
   }
 
+  .work-item img.work-bg {
+    display: block;
+    object-fit: cover;
+  }
+
   .work-item:hover .work-bg { transform: scale(1.05); }
 
   .work-item .work-overlay {
@@ -426,14 +431,7 @@
     letter-spacing: 0.05em;
   }
 
-  .work-1 .work-bg {
-    background:
-      linear-gradient(180deg, rgba(0,0,0,0.08), rgba(0,0,0,0.22)),
-      url("images/ひまわりっ童保育園.webp");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
+  .work-1 .work-bg { background: linear-gradient(135deg, #7A8B73, #5A6B52); }
   .work-2 .work-bg { background: linear-gradient(135deg, #7A8B73, #5A6B52); }
   .work-3 .work-bg { background: linear-gradient(135deg, #73788B, #525A6B); }
   .work-4 .work-bg { background: linear-gradient(135deg, #8B7A73, #6B5A52); }
@@ -705,6 +703,10 @@
 
     .about-visual { height: 280px; }
 
+    .hero-bg {
+      background-position: center;
+    }
+
     .services-grid {
       grid-template-columns: 1fr;
       gap: 1.5rem;
@@ -841,7 +843,7 @@
     </div>
     <div class="works-grid">
       <div class="work-item work-1 reveal">
-        <div class="work-bg"></div>
+        <img class="work-bg" src="images/ひまわりっ童保育園.webp" alt="ひまわりっ童保育園">
         <div class="work-overlay"><span>ひまわりっ童保育園</span></div>
       </div>
       <div class="work-item work-2 reveal">
